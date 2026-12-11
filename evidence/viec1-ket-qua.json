@@ -1,0 +1,56 @@
+{
+  "'họp'": {
+    "lich_hien": [
+      "Họp nhóm tuần"
+    ],
+    "loi_nhan": ""
+  },
+  "'HỌP'": {
+    "lich_hien": [
+      "Họp nhóm tuần"
+    ],
+    "loi_nhan": ""
+  },
+  "'Họp Nhóm'": {
+    "lich_hien": [
+      "Họp nhóm tuần"
+    ],
+    "loi_nhan": ""
+  },
+  "'  demo  '": {
+    "lich_hien": [
+      "Demo cho khách"
+    ],
+    "loi_nhan": ""
+  },
+  "'xyz'": {
+    "lich_hien": [],
+    "loi_nhan": "Không tìm thấy lịch phù hợp"
+  },
+  "'hop'": {
+    "lich_hien": [],
+    "loi_nhan": "Không tìm thấy lịch phù hợp"
+  },
+  "''": {
+    "lich_hien": [
+      "Họp nhóm tuần",
+      "Demo cho khách"
+    ],
+    "loi_nhan": ""
+  },
+  "dang_loc_hop_doi_gio": [
+    "Họp nhóm tuần\n\nPhòng Sen\n\nThứ Hai, 14/12 · 10:30–11:30\n\nĐổi giờ\nHủy lịch"
+  ],
+  "tu_khoa_con_giu": "họp",
+  "dang_loc_demo_huy": {
+    "lich_hien": [],
+    "loi_nhan": "Không tìm thấy lịch phù hợp"
+  },
+  "xoa_trang_sau_huy": [
+    "Họp nhóm tuần"
+  ],
+  "api_owner_nam": [
+    "Họp nhóm tuần 10:30-11:30"
+  ],
+  "console_errors": []
+}

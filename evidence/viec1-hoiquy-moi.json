@@ -1,0 +1,52 @@
+{
+  "tieu_de": "Lịch theo phòng",
+  "tung_phong": [
+    {
+      "phong": "Phòng Sen",
+      "tren_man": [
+        "Họp nhóm tuần\n\nNgười đặt: Nam\n\nThứ Hai, 14/12 · 09:00–10:00"
+      ],
+      "theo_api": [
+        "Họp nhóm tuần | Nam | 2026-12-14 09:00-10:00"
+      ],
+      "so_nut_trong_man": 0
+    },
+    {
+      "phong": "Phòng Trúc",
+      "tren_man": [
+        "Phỏng vấn\n\nNgười đặt: Hà\n\nThứ Hai, 14/12 · 13:30–14:30"
+      ],
+      "theo_api": [
+        "Phỏng vấn | Hà | 2026-12-14 13:30-14:30"
+      ],
+      "so_nut_trong_man": 0
+    },
+    {
+      "phong": "Phòng Mai",
+      "tren_man": [
+        "Demo cho khách\n\nNgười đặt: Nam\n\nThứ Ba, 15/12 · 14:00–15:30"
+      ],
+      "theo_api": [
+        "Demo cho khách | Nam | 2026-12-15 14:00-15:30"
+      ],
+      "so_nut_trong_man": 0
+    }
+  ],
+  "dinh_dang_ngay_gio_dung": true,
+  "huy_id3": {
+    "ok": true
+  },
+  "truc_sau_huy": "Phòng\nPhòng Sen\nPhòng Trúc\nPhòng Mai\n\nPhòng này chưa có lịch đặt nào.",
+  "truc_sau_huy_co_empty_state": true,
+  "sen_thu_tu": [
+    "Hôm trước",
+    "Họp sớm hơn",
+    "Họp nhóm tuần"
+  ],
+  "dang_tai": "Đang tải lịch của phòng...",
+  "loi": "Không tải được lịch của phòng",
+  "request_cua_man": [
+    "GET /api/bookings",
+    "GET /api/rooms"
+  ]
+}
